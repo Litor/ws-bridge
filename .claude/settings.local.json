@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm build:*)",
+      "mcp__web-reader__webReader",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(PORT=3000 cd:*)",
+      "Bash(PORT=9999 cd:*)"
+    ]
+  }
+}
